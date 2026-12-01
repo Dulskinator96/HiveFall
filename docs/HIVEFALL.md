@@ -43,3 +43,6 @@ Owner cue `done` received. Baseline: protocol commit 2a5c8c97a420925d72c86e249de
 
 ## HF-RC-001 — relay-first pause (2026-12-01)
 Game MD/ADR and 5Ws completed; design dispatch issue #3 remains queued. Owner corrected priority: prove Meta's return channel first via existing HF-META-004 Gmail test (issue #2); zero matching messages at latest scoped check, no direct issue comments at review. No fresh design deliverable or gameplay implementation accepted in this iteration. No server deployment. Resume engineering after independent delivery verification. Canonical game requirements remain unchanged.
+
+## HF-RC-001 — return-channel gate passed (2026-12-01)
+GPT independently retrieved an actual inbox message for HF-META-004, matching the challenge and issue #2 URL, with intended mailbox confirmed. Delivery verified; Meta authorship is reported in the message rather than independently authenticated. Owner requests collaboration mail archived; verified receipt labeled and archived, not deleted. Engineering pause for relay lifted. Next: retrieve Meta's DESIGN-001 deliverable for issue #3, compare source/revision, integrate only verified compatible findings. No new design receipt, source build or live deployment observed in this check; original project remains preserved.
