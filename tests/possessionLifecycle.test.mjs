@@ -1,0 +1,12 @@
+import * as api from '../src/possessionLifecycle.mjs';
+function runChecks(api){
+ const {makeUnit,livingOwned,mobile,population,possess,lifeAction,advanceLife}=api;
+ const fresh=()=>({...makeUnit('runner-1','runner',0,0),allies:[makeUnit('queen-1','queen',-5,0),makeUnit('egg-1','egg',2,0)],bio:800,seconds:0,outcome:'ongoing',enemy:{id:'security-1',x:5,z:0,hp:110,infectedBy:null},hiveNodes:[],camera:{x:10}});
+ let results=[];const check=(condition,label)=>{if(!condition)throw Error('FAIL '+label);results.push(label)};
+ let s=fresh();check(population(s)===2,'inert egg does not consume population');check(possess(s,'egg-1')&&s.id==='egg-1'&&s.bio===800&&s.camera.x===10,'possess egg preserves match and camera');check(s.allies.some(u=>u.id==='runner-1'),'previous unit preserved');check(!mobile(s),'egg immobile');check(!possess(s,'security-1'),'hostile possession rejected');
+ check(lifeAction(s,s)==='hatch_started'&&s.bio===785&&population(s)===3,'hatch commits cost and one slot');check(lifeAction(s,s)==='in_progress'&&s.bio===785,'no duplicate hatch charge');s.seconds=4;advanceLife(s);check(s.kind==='hatching','hatch not early');s.seconds=5;advanceLife(s);check(s.kind==='hatchling'&&s.hp===35&&mobile(s),'hatchling becomes mobile');check(lifeAction(s,s)==='host_required','host range gate');s.x=5;check(lifeAction(s,s)==='host_attached'&&s.enemy.infectedBy===s.id,'exclusive host claim');s.seconds=9;advanceLife(s);check(s.kind==='emerged'&&s.enemy.hp===0&&population(s)===3,'host exit preserves reserved identity');check(lifeAction(s,s)==='burrow_started'&&s.bio===750&&!mobile(s),'drone cost credited hatch payment');s.seconds=15;advanceLife(s);check(s.kind==='drone'&&s.hp===140&&s.hiveNodes.length===1&&population(s)===3,'drone and node emerge once');advanceLife(s);check(s.hiveNodes.length===1,'idempotent tick');
+ s=fresh();s.bio=14;let e=s.allies[1];check(lifeAction(s,e)==='hatch_blocked'&&e.kind==='egg'&&s.bio===14,'insufficient funds no mutation');s=fresh();s.allies.push(...Array.from({length:98},(_,i)=>makeUnit('cap-'+i,'runner',0,0)));check(population(s)===100&&lifeAction(s,s.allies[1])==='hatch_blocked','population cap enforced');
+ s=fresh();e=s.allies[1];lifeAction(s,e);s.seconds=5;advanceLife(s);e.x=5;lifeAction(s,e);s.enemy.hp=0;advanceLife(s);check(e.hp===0&&population(s)===2&&s.enemy.infectedBy===null,'host death interrupts and releases slot');check(livingOwned(s).some(u=>u.id==='queen-1'),'root independent of control');
+ return results;
+}
+console.log(JSON.stringify({passed:runChecks(api)},null,2));
