@@ -20,8 +20,8 @@
     },
     "preview": {
       "path": "preview/hivefall-3d.html",
-      "ref": "dev",
-      "blob": "8cfda117418ebd7b7f8bffc0d21de5f568463b1e"
+      "ref": "0e946838f75fb74c5d8dadaf92911d5566328bf8",
+      "blob": "0d77d1bf2bc10ca54f490da8fa9257728564c72f"
     },
     "rules": {
       "path": "src/matchRules.mjs",
@@ -32,6 +32,11 @@
       "path": "src/playtestObserver.mjs",
       "ref": "dev",
       "blob": "39c5f01b9ead13dc50f5600030e537bed08952c1"
+    },
+    "visualContracts": {
+      "path": "transformer/visual-contracts.json",
+      "ref": "dev",
+      "blob": "74596efafdc011d29a52427a9f853128f7d22808"
     }
   },
   "animationContracts": [
@@ -361,7 +366,8 @@
       ],
       "inputs": [
         "game",
-        "animation"
+        "animation",
+        "visualContracts"
       ],
       "recipe": "v1",
       "state": "planned"
@@ -373,7 +379,8 @@
         "geometry"
       ],
       "inputs": [
-        "animation"
+        "animation",
+        "visualContracts"
       ],
       "recipe": "v1",
       "state": "planned"
@@ -398,7 +405,8 @@
         "event.contract"
       ],
       "inputs": [
-        "animation"
+        "animation",
+        "visualContracts"
       ],
       "recipe": "v1",
       "state": "planned"
@@ -411,7 +419,8 @@
         "materials"
       ],
       "inputs": [
-        "animation"
+        "animation",
+        "visualContracts"
       ],
       "recipe": "v1",
       "state": "planned"
@@ -449,7 +458,8 @@
         "event.contract"
       ],
       "inputs": [
-        "animation"
+        "animation",
+        "visualContracts"
       ],
       "recipe": "v1",
       "state": "planned"
