@@ -1,7 +1,7 @@
 # HiveFall — Recursive collaboration control protocol
 Protocol: HF-RC-001 | Established 2026-12-01 | Branch: dev
-State: WAITING_FOR_DESIGN_002_RECEIPT
-Iteration: 002 dispatched; 001 design receipt reviewed and isolated rules tested.
+State: PAUSED_FOR_OWNER_RESUME
+Iteration: 002 historical dispatch; latest functional candidate greybox-07-lifecycle; next session production-art gate.
 
 ## Authority and trigger
 Owner directs Meta AI to REVIEW, then sends GPT the exact cue `done` in the HiveFall context. That cue authorizes GPT to initiate the next iteration; it is not a declaration that Meta's task succeeded. Do not initiate work before that cue. No background execution, automatic email sending, or independent Meta invocation is assumed. If another GPT session takes over, read this protocol and the existing game/collaboration documents first. Do not confuse unrelated uses of "done" with this workflow.
@@ -69,3 +69,6 @@ Owner redirects production toward reusable whole-game assembly rather than repea
 
 ## Quality correction — realism and production art (2026-12-01)
 Owner screenshot rejected greybox visual direction; approved original assets recovered and hashed. ADR-ANIM-011, visual-contracts.json and ADR-012 establish actual art production gate. Current candidate adds working lifecycle and possession with 19 isolated JS +16 mocked full-script checks; desktop browser and visual QA pending. Do not treat reference images or GIF as runtime models. No further broad Meta design generation: bounded specialist inputs may supply original mesh topology, anatomical rig, PBR and rain/audio recipes against exact references only, with deliverable files and actual tests. No transport experiment/new dispatch in this turn. Preserve product vision and use transformer for actual asset assembly, not repeated generic placeholder changes.
+
+## Session closeout — 2026-12-01
+Owner explicitly ends this session and will continue next time. Pause engineering and new Meta dispatches; do not interpret historical WAITING states as authorization. Latest canonical closeout is docs/HIVEFALL.md, with ADR-012, PRODUCT-OUTLINE.md, transformer/visual-contracts.json, transformer/manifest.json and feature/animation ADR-ANIM-011. Resume by reading these and verifying actual branch/source fingerprints rather than reconstructing the chat. Last desktop evidence greybox-06 rejected on art fidelity; latest candidate greybox-07 at bb39a99c3dcdcb73532f36cef2b777f0b3b7d742 remains browser/owner unverified (19 isolated JS +16 mocked integration checks previously passed). First next production target is a genuine Warrior/reactor/wet industrial scene, not additional placeholder styling. Original five reference binaries recovered but not yet committed. No new automation, external dispatch, deployment, branch merge or gameplay change during closeout. Existing monitoring status not reverified.
