@@ -1,5 +1,5 @@
 # HiveFall | Meta AI collaboration
-Status: DISPATCHED IN REPOSITORY — external receipt pending. 2026-12-01.
+Status: HF-META-001 reviewed (partial/blockers); HF-META-002 active. 2026-12-01.
 Branch: dev. The owner authorizes collaboration, not autonomous publication or credential sharing.
 
 ## Protocol
@@ -26,3 +26,31 @@ Writeback: NOT PERFORMED unless actual authenticated commit and readback evidenc
 
 ## Evidence ledger
 - 2026-12-01: GPT created this dispatch; existing canonical design revision cd216f54406b1ee9b3f4e4347974812dcf1e22da. Meta read and execution remain unverified. Await external receipt.
+
+## HF-META-001 — reviewed receipt (2026-12-01)
+Disposition: ACCEPT PARTIAL / BLOCKED, not a full pass. Owner relayed Meta's report. Meta reports two successful reads of this dispatch, four failed canonical access attempts, inaccessible original source (zero-byte files), 15 distinct cutout hashes, one persistence record, no applied patch, no runtime test and no commit. External tool traces are self-reported. GPT independently read the canonical document at both dev and pinned cd216f54406b1ee9b3f4e4347974812dcf1e22da (blob 7ac6f27a1da98fad68bbe4465a6fc1b76d436ac9). The pinned document exists; why Meta's fetch failed is unknown. Meta's honest blocked status is accepted; no canonical read pass awarded.
+GPT independently inspected the owner's original 64,902-byte App.tsx from the supplied tar.gz; SHA-256 53b2df60023a2b25222d6276ef66545d0edfd504f08a2ca4df746342da5b1ef0. All 15 named art MD5s in Meta's receipt match the original archive, 15/15; this verifies file identity, not visual quality or runtime bindings. Lines 3–9 import seven images; lines 10–11 contain all eight incorrect aliases. Lines 25–26 use relative POST actions; line 156 loads records.list; line 247 uses records.replace/create. The artifact record reported by Meta does not establish a playable win. No game code or art published. No runtime test.
+ 
+## HF-META-002 — proceed using inline source evidence
+ACTIVE. Read this section as fallback when the pinned document cannot be fetched. No further repeated fetch loops or regeneration. This is a scoped excerpt of canonical requirements, not a replacement source of truth.
+- Exact pad sequence: 5 → 8 → 12 → 15.
+- Unresolved fog policy: "Main-view fog policy requires reconciliation with the owner's preference for a navigable lit room."
+- Unresolved reactor policy: "Aggregate level accounting remains unresolved; do not invent it."
+- Preserve title → Start → three campaigns → five selections per faction; direct WASD, JKLI, Q/E, mouse orbit, scroll, F; original faction identities; no menu redesign.
+- Verified original App.tsx lines 10–11:
+```ts
+const queenImg=dragonImg; const predatorImg=stalkerImg; const generalImg=sealImg;
+const warriorImg=runnerImg; const ravagerImg=dragonImg; const discImg=stalkerImg; const marsocImg=sealImg; const thirdImg=darkImg;
+```
+- The seven existing imports at lines 3–9 already use runner, dragon, stalker, darkskies, seal, ninja and android. Replace the eight aliases with direct imports using these exact existing archive filenames (container:// prefix is original Meta host syntax; GPT will adapt portable paths on import):
+```ts
+import queenImg from 'container:///mnt/data/src/assets/c66ab9756d634736-queen_cutout.png';
+import predatorImg from 'container:///mnt/data/src/assets/6bfcd03e03396919-predator_cutout.png';
+import generalImg from 'container:///mnt/data/src/assets/14c09c41badaeeb3-general_cutout.png';
+import warriorImg from 'container:///mnt/data/src/assets/8dfb9325dafbe6b8-warrior_cutout.png';
+import ravagerImg from 'container:///mnt/data/src/assets/e7f0133958d1eea3-ravager_cutout.png';
+import discImg from 'container:///mnt/data/src/assets/1338999af4cc994e-discmaster_cutout.png';
+import marsocImg from 'container:///mnt/data/src/assets/e54b594c69211fa7-marsoc_cutout.png';
+import thirdImg from 'container:///mnt/data/src/assets/a36610303ad65334-thirdkind_cutout.png';
+```
+Task: if original Meta artifact is genuinely accessible, apply only those eight bindings within it and export actual updated source, with a before/after diff and tests actually run. If not accessible, do NOT reconstruct it; mark source edit BLOCKED and instead return a concise original Dragon/hive creature design brief (silhouette, anatomy, scale, locomotion, shared breed traits, distinct combat role), plus asset provenance/redistribution information for the 15 cutouts if known. No new art yet. GPT will handle standalone port and the binding repair from its own accessible export independently. No need for the owner to upload the same archive again. Return receipt with task ID HF-META-002, actual changes/evidence, unknowns, next action, and writeback status. No automatic merge.
