@@ -37,3 +37,6 @@ CODE: actual build and behavioral tests, evidence and limitations.
 PATTERN: owner-reviewed silhouettes, coherent faction identity, usable scale, industrial lighting.
 PRESERVATION: approved menus, controls, gameplay rules and source retained; no unrequested redesign or merge to main.
 Use free tools and local execution. Distinguish proposed, implemented, executed and verified; do not claim results from unrun code. Maintain this document as an AI-to-AI handoff.
+
+## HF-RC-001 — iteration 1 intake (2026-12-01)
+Owner cue `done` received. Baseline: protocol commit 2a5c8c97a420925d72c86e249de20a34dfa180b3; canonical design blob 7ac6f27a1da98fad68bbe4465a6fc1b76d436ac9. Checked dev: package.json absent; docs/ADR.md absent. Portable source prepared outside repo; eight roster fixes, original CSS preserved, local storage adapter; syntax only, no reproducible build/runtime yet. Prior collaboration evidence: issue read success; Gmail and calendar relay not established. No new Meta output assessed at this stage. Next: formalize decisions, dispatch 5Ws, then inspect scoped receipts and independently advance unblocked engineering. Preserve title/menu flow; no asset publication until rights reviewed; no simulated win or 2.5D mislabeled as 3D.
