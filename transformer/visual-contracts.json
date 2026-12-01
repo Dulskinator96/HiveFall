@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "product": "HiveFall",
+  "status": "reference-targets-not-produced",
+  "authority": {
+    "gameplay": "docs/HIVEFALL.md and docs/PRODUCT-OUTLINE.md on dev",
+    "presentation": "docs/content-creation/ADR-ANIMATION.md on feature/animation",
+    "precedence": "Canonical written requirements override illustrative text and stats in reference sheets."
+  },
+  "references": [
+    {
+      "id": "art.rts.awakening",
+      "name": "Reptilian Hivefall: Awakening RTS Command.png",
+      "observed": [
+        "Elevated tactical camera and selected units with lime ground rings",
+        "Organic chitin hive structures with luminous internal biomass, grounded on construction pads",
+        "Detailed industrial fortified research installation, warm local lighting, dark wet-looking terrain",
+        "Top-right tactical map, top resource strip, contextual bottom command and build panels"
+      ],
+      "targets": [
+        "scene.awakening",
+        "hud.strategic",
+        "reptilian.warrior",
+        "reptilian.genetic-reactor"
+      ],
+      "status": "concept-only"
+    },
+    {
+      "id": "art.factions",
+      "name": "HiveFall Faction Design Reference.png",
+      "observed": [
+        "Reptilian dark organic armor, acid-lime internal light",
+        "Veyr obsidian and ultraviolet phase technology",
+        "Armed Forces angular industrial hardware, blue lighting",
+        "Distinct roots, unit silhouettes and lifecycle visual sequences"
+      ],
+      "targets": [
+        "faction.reptilian",
+        "faction.veyr",
+        "faction.armed-forces"
+      ],
+      "status": "concept-only"
+    },
+    {
+      "id": "art.structures",
+      "name": "HIVEFALL Faction Structures Infographic.png",
+      "observed": [
+        "Distinct production, reactor, factory and defensive structures per faction",
+        "Reptilian rib-like spines and luminous membranes",
+        "Veyr smooth phase-energy forms",
+        "Military manufactured metal and blue instrumentation",
+        "Visual progression for pads and reactor tiers"
+      ],
+      "targets": [
+        "infrastructure.registry",
+        "geometry",
+        "materials",
+        "clips",
+        "vfx"
+      ],
+      "status": "concept-only"
+    }
+  ],
+  "pipeline": [
+    "reference interpretation",
+    "approved entity ID and scale",
+    "mesh and collision",
+    "materials",
+    "rig/socket/clip bindings",
+    "semantic sound and VFX",
+    "engine import",
+    "runtime screenshot comparison",
+    "owner acceptance"
+  ],
+  "limitations": [
+    "No production meshes, textures, sound or clips created from these images yet.",
+    "Do not bake a reference screenshot into the playable world.",
+    "Do not publish reference binaries or third-party assets without rights review.",
+    "Exact camera, gameplay labels, roster count and stats are governed by written canon."
+  ]
+}
