@@ -1,0 +1,531 @@
+{
+  "schema": 1,
+  "project": "HiveFall",
+  "purpose": "Planning inventory only; not a runtime or complete requirements extraction. Dependencies and recipes are proposed. No generated asset or release implied.",
+  "sources": {
+    "outline": {
+      "path": "docs/PRODUCT-OUTLINE.md",
+      "ref": "dev",
+      "blob": "942655e99923e8b232f452ae27ef358ba22c0084"
+    },
+    "animation": {
+      "path": "docs/content-creation/ADR-ANIMATION.md",
+      "ref": "feature/animation",
+      "blob": "c2315b9b655d11ebe66404b2f39bcd2357339226"
+    },
+    "game": {
+      "path": "docs/HIVEFALL.md",
+      "ref": "dev",
+      "blob": "3c605edb7c68378144e24987810996ba72389b32"
+    },
+    "preview": {
+      "path": "preview/hivefall-3d.html",
+      "ref": "dev",
+      "blob": "8cfda117418ebd7b7f8bffc0d21de5f568463b1e"
+    },
+    "rules": {
+      "path": "src/matchRules.mjs",
+      "ref": "dev",
+      "blob": "3518c0c40926f8e456ebcb87ed6582ed6308c966"
+    },
+    "observer": {
+      "path": "src/playtestObserver.mjs",
+      "ref": "dev",
+      "blob": "39c5f01b9ead13dc50f5600030e537bed08952c1"
+    }
+  },
+  "animationContracts": [
+    {
+      "id": "ADR-ANIM-001",
+      "title": "Character-centered camera"
+    },
+    {
+      "id": "ADR-ANIM-002",
+      "title": "Visual correlation and asset identity"
+    },
+    {
+      "id": "ADR-ANIM-003",
+      "title": "Animation state contracts"
+    },
+    {
+      "id": "ADR-ANIM-004",
+      "title": "Tactical command and behavior"
+    },
+    {
+      "id": "ADR-ANIM-005",
+      "title": "Performance and integration gates"
+    },
+    {
+      "id": "ADR-ANIM-006",
+      "title": "Dual gameplay modes (owner correction, 2026-12-01)"
+    },
+    {
+      "id": "ADR-ANIM-007",
+      "title": "Expansion clearance, neutral ecology and asymmetric defensive attachments"
+    },
+    {
+      "id": "ADR-ANIM-008",
+      "title": "Combat feedback and biological ascension"
+    },
+    {
+      "id": "ADR-ANIM-009",
+      "title": "Reconnaissance presentation"
+    },
+    {
+      "id": "ADR-ANIM-010",
+      "title": "First-class dual-mode parity"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "P01",
+      "title": "Core rules",
+      "deps": [],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P02",
+      "title": "Economy",
+      "deps": [
+        "P01"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P03",
+      "title": "Infrastructure",
+      "deps": [
+        "P01",
+        "P02"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P04",
+      "title": "Production",
+      "deps": [
+        "P02",
+        "P03"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P05",
+      "title": "Combat",
+      "deps": [
+        "P01"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P06",
+      "title": "Abilities",
+      "deps": [
+        "P05"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P07",
+      "title": "Research",
+      "deps": [
+        "P02",
+        "P03"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P08",
+      "title": "Orders",
+      "deps": [
+        "P01",
+        "P04",
+        "P06"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P09",
+      "title": "AI",
+      "deps": [
+        "P08",
+        "P02"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P10",
+      "title": "World",
+      "deps": [
+        "P01"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P11",
+      "title": "Ecology",
+      "deps": [
+        "P10",
+        "P04"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P12",
+      "title": "Territory",
+      "deps": [
+        "P10",
+        "P08"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P13",
+      "title": "Campaign",
+      "deps": [
+        "P01",
+        "P09",
+        "P11",
+        "P12",
+        "P15",
+        "P19"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P14",
+      "title": "Skirmish",
+      "deps": [
+        "P01",
+        "P09",
+        "P10"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P15",
+      "title": "Recon",
+      "deps": [
+        "P10",
+        "P05"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P16",
+      "title": "Player experience",
+      "deps": [
+        "P08",
+        "P13",
+        "P14"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P17",
+      "title": "Persistence",
+      "deps": [
+        "P01",
+        "P13",
+        "P14"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P18",
+      "title": "Connectivity",
+      "deps": [
+        "P17"
+      ],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "P19",
+      "title": "Narrative",
+      "deps": [],
+      "inputs": [
+        "outline",
+        "game"
+      ],
+      "recipe": "spec-v1",
+      "state": "specification"
+    },
+    {
+      "id": "event.contract",
+      "title": "Semantic simulation/presentation events",
+      "deps": [
+        "P01"
+      ],
+      "inputs": [
+        "outline",
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "geometry",
+      "title": "Models, infrastructure, terrain and LOD",
+      "deps": [
+        "P10"
+      ],
+      "inputs": [
+        "game",
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "materials",
+      "title": "Textures, shaders and faction visual families",
+      "deps": [
+        "geometry"
+      ],
+      "inputs": [
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "rig",
+      "title": "Skeletons, sockets and skinning",
+      "deps": [
+        "geometry"
+      ],
+      "inputs": [
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "clips",
+      "title": "Animation clips, blend states and transitions",
+      "deps": [
+        "rig",
+        "event.contract"
+      ],
+      "inputs": [
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "vfx",
+      "title": "Particles, lights, decals and effects",
+      "deps": [
+        "event.contract",
+        "materials"
+      ],
+      "inputs": [
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "sfx",
+      "title": "Sound banks, spatial cues, surface/creature variants",
+      "deps": [
+        "event.contract"
+      ],
+      "inputs": [
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "music",
+      "title": "Music, ambience and adaptive transitions",
+      "deps": [
+        "event.contract",
+        "P19"
+      ],
+      "inputs": [
+        "game"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "hud",
+      "title": "Dual-mode cameras, controls, HUD and accessibility",
+      "deps": [
+        "P16",
+        "event.contract"
+      ],
+      "inputs": [
+        "animation"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "rules.existing",
+      "title": "Existing isolated rule component",
+      "deps": [
+        "P01"
+      ],
+      "inputs": [
+        "rules"
+      ],
+      "recipe": "v1",
+      "state": "component-tested-prior"
+    },
+    {
+      "id": "observer.existing",
+      "title": "Existing isolated observer component",
+      "deps": [],
+      "inputs": [
+        "observer"
+      ],
+      "recipe": "v1",
+      "state": "component-tested-prior"
+    },
+    {
+      "id": "runtime",
+      "title": "Engine adapter and authoritative scene assembly",
+      "deps": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "event.contract",
+        "geometry",
+        "materials",
+        "rig",
+        "clips",
+        "vfx",
+        "sfx",
+        "music",
+        "hud",
+        "rules.existing",
+        "observer.existing"
+      ],
+      "inputs": [
+        "preview"
+      ],
+      "recipe": "v1",
+      "state": "planned"
+    },
+    {
+      "id": "verify",
+      "title": "Build, functional, visual, audio, performance and preservation gates",
+      "deps": [
+        "runtime"
+      ],
+      "inputs": [],
+      "recipe": "v1",
+      "state": "planned"
+    }
+  ]
+}
