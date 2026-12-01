@@ -432,3 +432,6 @@ Prioritize RTS controls and fixed-world movement. Shift or a controller button a
 
 ### FND-011 clarification — non-occluding map symbology
 Owner requires hollow marker outlines rather than solid symbols: mission triangle and discovery square, interest squares, friendly units/infrastructure and detected hostiles must not obscure underlying tactical terrain. Retain fog and discovery conditions; filled terrain shading is not a marker.
+
+### FND-011 refinement — camera axes and ownership-gated group selection
+Owner requests the successful TowerFlow-style camera controls: camera movement must remain intuitive on screen after orbit, without flipping directional keys. Distinguish screen-aligned camera translation (W/I forward on screen, D/L right, A/J left, S/K back) from world-fixed direct character WASD. Retain Shift/controller acceleration, separate poses, fog, outlined markers. Small 12 CSS-pixel cursor; tap closest friendly unit, hold to expand hollow selection radius, release selects eligible living player units only, Shift additive. Three-Warrior squad is an RTS test fixture, not campaign starting roster approval. Reference art remains visual target; procedural geometry pass does not meet final visual fidelity.
