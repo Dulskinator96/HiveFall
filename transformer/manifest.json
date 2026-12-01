@@ -6,12 +6,12 @@
     "outline": {
       "path": "docs/PRODUCT-OUTLINE.md",
       "ref": "dev",
-      "blob": "942655e99923e8b232f452ae27ef358ba22c0084"
+      "blob": "da07cc8f23e1d48d9b746ad1b0568291585c256d"
     },
     "animation": {
       "path": "docs/content-creation/ADR-ANIMATION.md",
       "ref": "feature/animation",
-      "blob": "c2315b9b655d11ebe66404b2f39bcd2357339226"
+      "blob": "554153a929db2a930db1ca209e2a1beddf1c8142"
     },
     "game": {
       "path": "docs/HIVEFALL.md",
@@ -20,8 +20,8 @@
     },
     "preview": {
       "path": "preview/hivefall-3d.html",
-      "ref": "0e946838f75fb74c5d8dadaf92911d5566328bf8",
-      "blob": "0d77d1bf2bc10ca54f490da8fa9257728564c72f"
+      "ref": "dev",
+      "blob": "289933c70c457778ecf926e861b6342c5aa5b9fa"
     },
     "rules": {
       "path": "src/matchRules.mjs",
@@ -36,7 +36,12 @@
     "visualContracts": {
       "path": "transformer/visual-contracts.json",
       "ref": "dev",
-      "blob": "74596efafdc011d29a52427a9f853128f7d22808"
+      "blob": "f45d87b3696ea8d7764c911b02f8fd32dbd23ff6"
+    },
+    "lifecycle": {
+      "path": "src/possessionLifecycle.mjs",
+      "ref": "dev",
+      "blob": "15288761fea2050cbb97970bec861b9cdcaed4ce"
     }
   },
   "animationContracts": [
@@ -79,6 +84,10 @@
     {
       "id": "ADR-ANIM-010",
       "title": "First-class dual-mode parity"
+    },
+    {
+      "id": "ADR-ANIM-011",
+      "title": "Realism, species anatomy and source-preserved art production (2026-12-01)"
     }
   ],
   "nodes": [
@@ -487,6 +496,21 @@
       "state": "component-tested-prior"
     },
     {
+      "id": "lifecycle.existing",
+      "title": "Implemented prototype lifecycle and unit possession",
+      "deps": [
+        "P04",
+        "P11",
+        "P16",
+        "event.contract"
+      ],
+      "inputs": [
+        "lifecycle"
+      ],
+      "recipe": "v1",
+      "state": "component-tested; mock-runtime-tested; browser-pending"
+    },
+    {
       "id": "runtime",
       "title": "Engine adapter and authoritative scene assembly",
       "deps": [
@@ -519,7 +543,8 @@
         "music",
         "hud",
         "rules.existing",
-        "observer.existing"
+        "observer.existing",
+        "lifecycle.existing"
       ],
       "inputs": [
         "preview"
