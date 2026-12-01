@@ -343,3 +343,68 @@ Queue proposal one active + four waiting per production structure, atomic resour
 
 ## FND-003A — Reconnaissance specialization (2026-12-01)
 Owner requests proceed with recon integration; design only, no established engineering cue. Preserve 48 archetypes and five initial selections per faction. Proposed direct possession of acquired eligible recon units; root remains independent. Runner/Probe/SEAL early recon; Phantom/Phase Lurker/Ninja L6 assassins; Void Wyvern/Phantom Sovereign/SPECTRE-X L12 supreme. Proposed detection metres/concealment percent/critical chance percent/critical multiplier: Runner 30/20/10/1.5; Phantom 35/65/25/2; Stinger 30/25/15/1.5; Burrower 25/50/20/1.75; Probe 45/20/5/1.5; Phase Lurker 40/70/25/2; Infector 35/30/10/1.5; SEAL 40/35/15/1.75; Ninja 35/65/25/2; Sniper 65/50/30/2. Concealment reduces ordinary detection radius; specialized sensors override, line of sight/fog still apply. Phantom venom 6/s for 5s cooldown 8s, cloak 10s cooldown25s, dash +50% speed 3s cooldown12s. Phase Lurker short teleport cooldown15s, neural slow25% cooldown12s duration pending, cloak12s cooldown30s. Ninja precision 1.75x cooldown10s, fictional disruptor 4/s for5s cooldown12s, cloak10s cooldown25s. Attack breaks cloak; existing 4s reentry delay and opening-hit proposal retained, critical/ability stacking unresolved. Proposed recon upgrades map existing four research slots, not extra mandatory tree; exact effects pending. RTS commands scout/track/ambush/disengage, direct mode possession preserves orders for other units. No real toxic substance details. 5Ws: owner requests viable assassin; GPT drafts mechanics; Dec1; dev; tactical diversity. Status DRAFTED; no numerical balance verified or backlog checkbox closed.
+
+## Delegated design checkpoint — 2026-12-01
+Owner authorizes reversible design decisions to improve user experience. Preserve established requirements; no engineering cue or release authorization inferred. Who owner/GPT; what complete design backlog; when Dec1; where dev; why player freedom, asymmetry, depth, accessibility, replayability and efficiency.
+## FND-003B — Combat role registry (draft)
+Format unit | primary role | signature active | passive. Existing stats and FND-003A abilities prevail. Names below are abstract gameplay concepts, not real-world tactics.
+### Reptilian
+- Queen | command | brood rally | regeneration
+- Hatchling | infiltration | host attach | small profile
+- Runner | scout | sprint | tracking
+- Drone | logistics | harvest | carry bonus
+- Warrior | assault | tail strike | ascension
+- Stinger | ranged | acid volley | corrosion
+- Burrower | subterranean | emerge ambush | seismic sense
+- Ravager | siege | charge | structure bonus
+- Phantom | assassin | venom cloak dash | concealment
+- Praetorian | guardian | intercept | nearby protection
+- Leviathan | artillery | acid barrage | splash
+- Dragon | aerial | acid sweep | flight
+- Apex Dragon | supreme aerial | acid storm | aerial endurance
+- Void Wyvern | supreme assassin | concealed dive | tracking
+- Tyrannox | supreme siege | seismic shock | structure resistance
+- Hydra Prime | supreme support | regeneration field | multi-target attack
+### Veyr
+- Overmind | command support | neural rally | command aura
+- Probe | scout | scan | flight
+- Assimilator | logistics | extract | conversion
+- Infector | controller | neural impairment | disruption
+- Stalker | precision melee | phase lunge | tracking
+- Null Caster | controller | null pulse | energy resistance
+- Grav Walker | assault | gravity pull | heavy stability
+- Mindweaver | controller | neural bind | psychic resistance
+- Phase Lurker | assassin | phase cloak disruption | concealment
+- Aegis | guardian | shield field | shield recharge
+- Void Engine | siege | rift barrage | structure pressure
+- Ascendant | aerial | energy sweep | flight
+- Phantom Sovereign | supreme assassin | quantum cloak strike | sensor evasion
+- Titan Overlord | supreme guardian | adaptive barrier | nanoarmor
+- Void Reaper | supreme siege | phase rupture | displacement resistance
+- Omega Hunter | supreme hunter | predictive mark | tracking
+### Military
+- General | command | rally support | command aura
+- Rifleman | assault | focused fire | formation bonus
+- Engineer | logistics | repair | construction
+- Navy SEAL | scout | recon scan | mobility
+- MARSOC Raider | assault | breach | resilience
+- Sniper | marksman | precision shot | range
+- Heavy Gunner | guardian | suppression | stability
+- Ninja | assassin | precision cloak disruptor | concealment
+- Android | assault | self repair | mechanical immunity
+- Assault Mech | guardian | defensive stance | armor
+- Battle Tank | siege | siege shot | structure pressure
+- Gunship | aerial | air sweep | flight
+- ARCHANGEL | supreme aerial | mode transform | mobility
+- COLOSSUS | supreme siege | siege barrage | armor
+- SPECTRE-X | supreme assassin | optical cloak strike | tracking
+- JUGGERNAUT | supreme guardian | defense field | damage interception
+Mothership separate root: phase deployment, surveillance, command aura; stats pending. Role counters: scout reveals cloak; guardian protects fragile specialists; siege counters structures but vulnerable to mobile assault; air requires eligible AA; controller disrupts but has limited damage; support vulnerable without escorts. No guaranteed hard counter. Active abilities use simulation cooldown, eligibility, range and interruption; no double damage. Default no friendly fire, optional skirmish setting; no critical multiplier stacking until explicit rule. 
+## FND-004 — Research architecture candidate
+Four ordered research slots per archetype, 192 total across 48; preserve named conventional upgrades. Research faction-wide for matching archetype, not per unit; new and existing units inherit effects; rank separate. One active research per reactor, queued research reserves resources; cancellation rules from production candidate. Reactor destruction pauses its research and reduces current tech contribution; completed research retained, new production requires current prerequisites, existing units remain usable. No automatic unlock on campaign level. Supreme prerequisites: L12, two max reactors, relevant conventional upgrade paths, supreme production structure; exact hybrid recipe and all individual effects pending. Building upgrades I–V separate from reactor contribution and unit research. 
+## FND-005 — Ecology and territory candidate
+Wildlife states idle/forage/flee/defend/captured/dead; bounded habitat population and respawn only outside active combat/visible area; host consumption unique. Reptilian lifecycle sack→egg→hatchling→host→exit→burrow→cocoon→breed+node; no duplicate resource/population credit. Reserve slot at committed birth, transfer reservation across lifecycle; uncommitted eggs inert inventory, active hatchling counts as unit, conversion replaces rather than adds slot. Host death interrupts unless completed exit; exact durations pending. Neutral settlement states neutral/contested/controlled/disabled; proposed capture requires eligible unit within radius and no hostile contest, progress pauses under contest; faction-specific infest/assimilate/occupy; no automatic main-base victory credit. Resource settlement yield remains FND-002 candidate. 
+## FND-006 — Command and AI candidate
+Order priority explicit player > queued > stance > idle; emergency retreat only if enabled. Stances passive/defensive/aggressive/guard/stealth/hold fire; formation loose/line/wedge/column with collision-aware spacing, group speed slowest eligible member unless split. AI uses same economy, fog, tech and population rules; difficulty changes planning cadence, priorities and reaction delay rather than hidden resources by default. Strategic economy/defense/expansion/offense states; tactical target selection by threat, role and reachable distance. Neutral wildlife independent. Offline single-player first; no online promise. 
+## FND-007/008 — Match and UX candidate
+Skirmish 2–8 slots, team/FFA, AI difficulty, starting resources/tech presets, optional neutrals; default root/base victory predicate preserved pending conflict resolution. Campaign missions independent starting armies by default, unlocks persist; optional objectives reward resources or score, not substitute victory. Pause allows planning; resume executes orders. Encyclopedia exposes stats, counters, host requirements and upgrade dependencies; match results include resources, losses, kills, objectives, assisted flag. Save versioned state and separate settings; no cloud requirement. Optional features remain candidates. No checkbox closed solely on drafting; no code, asset or dispatch changes.
