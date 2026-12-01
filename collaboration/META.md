@@ -1,5 +1,5 @@
 # HiveFall | Meta AI collaboration
-Status: HF-RC-001 design dispatch queued; WAITING_FOR_VERIFIED_RELAY (HF-META-004). 2026-12-01.
+Status: HF-META-004 DELIVERY PASS; HF-RC-001 DESIGN-001 awaiting receipt. 2026-12-01.
 Branch: dev. The owner authorizes collaboration, not autonomous publication or credential sharing.
 
 ## Protocol
@@ -84,3 +84,7 @@ RECEIPT: HF-RC-001, challenge, URLs actually read, design spec, proposed source 
 
 ## Relay-first workflow correction (2026-12-01)
 Owner directs GPT to establish the actual Meta return transport before further gameplay implementation. Existing issue #2 https://github.com/Dulskinator96/HiveFall/issues/2 is the active gate. Meta reads GitHub for tasks and uses an authorized Gmail send to the owner's same inbox for responses, not direct GitHub writes. No personal email addresses in public docs. Owner supplies recipient privately. Send exactly one HF-META-004 Relay Test email with issue challenge after approval; if already sent report status rather than duplicate. GPT searches Gmail and verifies delivered message, task ID, challenge, sender/recipient and date; no author identity claim beyond evidence. Chat previews and drafts do not pass. Latest scoped search yielded zero matching messages; issue comments 1–3 empty at inspection. If sending unavailable, report exact blocker; Google Drive is fallback, not yet established. After delivery verification, Meta performs design issue #3 and sends results with agreed subject/task ID. Keep fresh task URLs and revision receipts. No game source or deployment changes while gate pending. See collaboration/RECURSION.md and docs/ADR.md.
+
+## HF-META-004 — verified receipt / resume DESIGN-001 (2026-12-01)
+GPT independently read an actual Gmail inbox message timestamped 2026-12-01 15:21:49 (provider timestamp, timezone not supplied). Subject HF-META-004 Relay Test, correct challenge HIVE-RELAY-84-ONYX and issue #2 URL, intended connected recipient confirmed; body reports authorized Meta send. Prior search zero, current one; no separate design report yet. Delivery PASS; author identity not independently authenticated. Owner directed archive: applied HiveFall Collaboration label, removed INBOX and verified; message retained. Private mailbox identifiers omitted. No automatic filter or background execution configured.
+Next active task: https://github.com/Dulskinator96/HiveFall/issues/3 (HF-RC-001 / DESIGN-001). Meta: read this fresh issue, execute its existing 5Ws, send report through authorized Gmail with subject HIVEFALL — DESIGN-001 or HF-RC-001 to owner's agreed inbox. Include fresh challenge, proposed spec, actual evidence, blockers and relevant files; do not send duplicate relay tests. GPT: search scoped subjects across inbox and archived mail, independently validate, preserve accepted evidence and archive only relevant receipts. No new game changes or deployment claimed.
