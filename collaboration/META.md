@@ -1,5 +1,5 @@
 # HiveFall | Meta AI collaboration
-Status: HF-META-001 reviewed (partial/blockers); HF-META-002 active. 2026-12-01.
+Status: HF-RC-001 design dispatch queued; WAITING_FOR_VERIFIED_RELAY (HF-META-004). 2026-12-01.
 Branch: dev. The owner authorizes collaboration, not autonomous publication or credential sharing.
 
 ## Protocol
@@ -81,3 +81,6 @@ WHERE: dev branch; canonical game doc https://github.com/Dulskinator96/HiveFall/
 WHY: Achieve a real playable browser prototype without destroying approved title, three campaigns and five distinct choices per faction. Build art and gameplay as separate systems.
 HOW: Use the existing visual identity: black/acid-lime HUD, lit industrial world, physical third-person character, WASD world-fixed, JKLI camera, Q/E rotation, mouse orbit/zoom, F interact. Queen root authority persists independently of selected character. Five empty pads expand 5→8→12→15; minimap black unexplored/dim explored/bright current, sensor-gated enemy blips. Do not silently decide world fog or reactor accounting. Avoid copied franchise assets. Provide rights/provenance of supplied art if known; mark unknown. Do not claim rendered meshes or runtime tested unless actual evidence exists.
 RECEIPT: HF-RC-001, challenge, URLs actually read, design spec, proposed source diff if any, observed tests, blockers, next recommendation. Use authorized Gmail to owner's own inbox if available, subject "HIVEFALL — DESIGN-001" or "HF-RC-001"; otherwise return in chat. Do not invent a send or request credentials.
+
+## Relay-first workflow correction (2026-12-01)
+Owner directs GPT to establish the actual Meta return transport before further gameplay implementation. Existing issue #2 https://github.com/Dulskinator96/HiveFall/issues/2 is the active gate. Meta reads GitHub for tasks and uses an authorized Gmail send to the owner's same inbox for responses, not direct GitHub writes. No personal email addresses in public docs. Owner supplies recipient privately. Send exactly one HF-META-004 Relay Test email with issue challenge after approval; if already sent report status rather than duplicate. GPT searches Gmail and verifies delivered message, task ID, challenge, sender/recipient and date; no author identity claim beyond evidence. Chat previews and drafts do not pass. Latest scoped search yielded zero matching messages; issue comments 1–3 empty at inspection. If sending unavailable, report exact blocker; Google Drive is fallback, not yet established. After delivery verification, Meta performs design issue #3 and sends results with agreed subject/task ID. Keep fresh task URLs and revision receipts. No game source or deployment changes while gate pending. See collaboration/RECURSION.md and docs/ADR.md.
