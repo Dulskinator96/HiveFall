@@ -1,7 +1,7 @@
 # HiveFall — Recursive collaboration control protocol
 Protocol: HF-RC-001 | Established 2026-12-01 | Branch: dev
-State: WAITING_FOR_VERIFIED_RELAY
-Iteration: 001 (documentation and dispatch completed; engineering paused by owner).
+State: WAITING_FOR_DESIGN_RECEIPT
+Iteration: 001 (relay gate passed; design dispatch active).
 
 ## Authority and trigger
 Owner directs Meta AI to REVIEW, then sends GPT the exact cue `done` in the HiveFall context. That cue authorizes GPT to initiate the next iteration; it is not a declaration that Meta's task succeeded. Do not initiate work before that cue. No background execution, automatic email sending, or independent Meta invocation is assumed. If another GPT session takes over, read this protocol and the existing game/collaboration documents first. Do not confuse unrelated uses of "done" with this workflow.
@@ -36,3 +36,6 @@ Next action: wait for owner to prompt Meta REVIEW and then send `done`. First it
 This instruction supersedes independent engineering during a missing receipt for now. Establish the return channel BEFORE further game implementation or deployment. GitHub dev and fresh issues remain outbound tasks/source of truth. Meta sends actual task receipts to the owner's same authorized Gmail inbox; GPT retrieves only HiveFall-specific messages, checks the task ID and challenge, records evidence and then integrates accepted changes. Keep the address private (not in public Git). If Gmail send is unavailable, test a shared Google Drive document with scoped permissions instead. Do not open a new infrastructure experiment while the existing relay test is pending.
 Gate: HF-META-004 issue #2, actual email subject HF-META-004 Relay Test and matching challenge, delivered message (not a chat preview or draft). Verify the mailbox/account and receipt independently; self-addressed email alone does not authenticate which AI authored it. Owner approval may be required. Do not send the test from GPT. Next cue: done / review relay in HiveFall context after Meta's send. Once gate passes, resume HF-RC-001 DESIGN-001 issue #3, preserving iteration order and final owner verification. No autonomous triggering is implied.
 - HF-RC-001 | game MD and ADR updated; 5Ws dispatch issue #3 verified; scoped Gmail search returned zero; issues 1–3 had zero comments at inspection; no fresh Meta deliverable; owner corrected workflow to prioritize relay | WAITING_FOR_VERIFIED_RELAY | no source changes or deployment verified.
+
+## HF-RC-001 — relay verified and mailbox hygiene (2026-12-01)
+Owner cue done received; scoped Gmail search and read confirmed delivered HF-META-004 with matching challenge and issue #2 URL. Gate PASS for return transport; self-reported Meta origin not independently authenticated. Owner requests project email archiving: label HiveFall Collaboration, archive after receipt verification, search all mail for future reviews, retain message, do not delete or affect unrelated messages. No persistent Gmail filter or autonomous trigger established. Game work resumes under original gates; next receipt is DESIGN-001 issue #3, not another relay test. No design deliverable or source deployment observed in this cycle. Await owner cue after Meta REVIEW of issue #3; carry forward existing 5Ws without duplication.
