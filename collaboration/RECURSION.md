@@ -1,7 +1,7 @@
 # HiveFall — Recursive collaboration control protocol
 Protocol: HF-RC-001 | Established 2026-12-01 | Branch: dev
-State: WAITING_FOR_DESIGN_RECEIPT
-Iteration: 001 (relay gate passed; design dispatch active).
+State: WAITING_FOR_DESIGN_002_RECEIPT
+Iteration: 002 dispatched; 001 design receipt reviewed and isolated rules tested.
 
 ## Authority and trigger
 Owner directs Meta AI to REVIEW, then sends GPT the exact cue `done` in the HiveFall context. That cue authorizes GPT to initiate the next iteration; it is not a declaration that Meta's task succeeded. Do not initiate work before that cue. No background execution, automatic email sending, or independent Meta invocation is assumed. If another GPT session takes over, read this protocol and the existing game/collaboration documents first. Do not confuse unrelated uses of "done" with this workflow.
@@ -45,3 +45,6 @@ Owner requests connection between the two assistants via established GitHub/Gmai
 
 ## Productive overlap and candidate calendar relay (2026-12-01)
 Owner reports Meta email sends require manual consent and suggests Calendar and productive observation during Meta runtime. Adopt bounded independent work during authorized iterations: inspect source/requirements, prepare acceptance tests, check prior revisions and run useful tests, then recheck scoped incoming receipts once at a natural checkpoint. Do not waste compute on timers, poll aggressively, manufacture execution, or assume 10 seconds is sufficient. Respect the existing owner cue and final verification gates. Calendar is a candidate control plane, not proven transport: Meta should verify its connected primary account matches the owner's GPT-connected account privately, then if authorized create one nonblocking private project event with active task ID, issue URL, challenge and actual status; no invitations or unrelated changes. GPT must independently read it and correlate fields before treating calendar as viable. No new calendar event or automation created by GPT in this change. Existing Gmail consent remains required and must not be circumvented. If calendar also requires approval or cannot be read, retain Gmail and consider authorized shared Drive. Keep issue #3 active; no redundant game task.
+
+## HF-RC-001 completion / HF-RC-002 handoff (2026-12-01)
+Actual Meta DESIGN-001 delivered and read with challenge match, previously archived; design proposal partially accepted, no runtime or asset license proven. GPT inspected portable source and implemented independent pure match rules, 11/11 Node tests pass, exact committed blob readback. Source UI remains untouched; build/3D/host gates open. Next fresh task issue #4; no repeating issue #3 unless necessary. See docs/HIVEFALL.md, docs/ADR.md and collaboration/META.md for findings, tests and 5Ws. Calendar identity remains mismatched; Outlook year 2800 readback passed for GPT only. Gmail continues to function. Owner cue remains required for engineering; no autonomous Meta activation. Monitor status retrieval unavailable this turn; do not claim verified scheduled execution. No game deployment until build/rights/workspace gates pass.
