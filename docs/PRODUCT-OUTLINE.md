@@ -1,0 +1,330 @@
+# HiveFall — Product outline and design gap register
+2026-12-01. Design audit of docs/HIVEFALL.md and feature/animation ADR set. Existing requirements preserved; gaps include partially specified systems, not necessarily absent features. No implementation or testing/visual/audio production tasks here. Optional scope candidates require owner approval; no implied commitment to multiplayer, diplomacy, weather effects or other additions.
+
+## P01 — Core rules
+- [ ] CORE-01 match loop
+- [ ] CORE-02 starting resources/units
+- [ ] CORE-03 simulation speed
+- [ ] CORE-04 pause
+- [ ] CORE-05 root succession
+- [ ] CORE-06 character death
+- [ ] CORE-07 character switching
+- [ ] CORE-08 surrender/restart
+- [ ] CORE-09 victory/draw
+- [ ] CORE-10 campaign versus skirmish
+
+## P02 — Economy
+- [ ] ECO-01 resource types
+- [ ] ECO-02 starting quantities
+- [ ] ECO-03 acquisition rates
+- [ ] ECO-04 storage
+- [ ] ECO-05 transport
+- [ ] ECO-06 depletion
+- [ ] ECO-07 unit costs
+- [ ] ECO-08 construction costs
+- [ ] ECO-09 research costs
+- [ ] ECO-10 healing costs
+- [ ] ECO-11 conversion
+- [ ] ECO-12 refunds
+- [ ] ECO-13 sharing
+- [ ] ECO-14 delegated harvesting
+- [ ] ECO-15 disruption/recovery
+- [ ] ECO-16 rewards
+
+## P03 — Infrastructure
+- [ ] BASE-01 building registry
+- [ ] BASE-02 durability
+- [ ] BASE-03 build times
+- [ ] BASE-04 prerequisites
+- [ ] BASE-05 upgrade costs/times
+- [ ] BASE-06 sockets
+- [ ] BASE-07 turrets
+- [ ] BASE-08 sentinel
+- [ ] BASE-09 repair
+- [ ] BASE-10 demolition
+- [ ] BASE-11 replacement
+- [ ] BASE-12 queues
+- [ ] BASE-13 rally
+- [ ] BASE-14 power
+- [ ] BASE-15 forward bases
+- [ ] BASE-16 supreme bases
+- [ ] BASE-17 capture
+
+## P04 — Production
+- [ ] UNIT-01 production time
+- [ ] UNIT-02 structure requirements
+- [ ] UNIT-03 cap progression
+- [ ] UNIT-04 lifecycle reservations
+- [ ] UNIT-05 passengers
+- [ ] UNIT-06 queue priority
+- [ ] UNIT-07 refunds
+- [ ] UNIT-08 reinforcement
+- [ ] UNIT-09 dismissal
+- [ ] UNIT-10 elite limits
+- [ ] UNIT-11 root uniqueness
+- [ ] UNIT-12 captured population
+- [ ] UNIT-13 transport
+- [ ] UNIT-14 interruptions
+
+## P05 — Combat
+- [ ] COM-01 weapon stats
+- [ ] COM-02 assignments
+- [ ] COM-03 accuracy/evasion
+- [ ] COM-04 criticals
+- [ ] COM-05 projectiles
+- [ ] COM-06 splash
+- [ ] COM-07 friendly fire
+- [ ] COM-08 cover/elevation
+- [ ] COM-09 shields
+- [ ] COM-10 healing
+- [ ] COM-11 ammo
+- [ ] COM-12 switching
+- [ ] COM-13 status stacking
+- [ ] COM-14 poison/acid/burning/paralysis
+- [ ] COM-15 suppression
+- [ ] COM-16 air combat
+- [ ] COM-17 underground combat
+- [ ] COM-18 stealth
+- [ ] COM-19 capture
+- [ ] COM-20 kill credit
+- [ ] COM-21 resistance
+- [ ] COM-22 hazards
+- [ ] COM-23 disengagement
+- [ ] COM-24 simultaneous deaths
+
+## P06 — Abilities
+- [ ] ABIL-01 active
+- [ ] ABIL-02 passive
+- [ ] ABIL-03 costs
+- [ ] ABIL-04 cooldowns/durations
+- [ ] ABIL-05 eligibility
+- [ ] ABIL-06 interruption
+- [ ] ABIL-07 combinations
+- [ ] ABIL-08 buffs/debuffs
+- [ ] ABIL-09 auto/manual
+- [ ] ABIL-10 root powers
+- [ ] ABIL-11 supreme powers
+- [ ] ABIL-12 counters
+
+## P07 — Research
+- [ ] TECH-01 dependency tree
+- [ ] TECH-02 reactor accounting
+- [ ] TECH-03 prerequisites
+- [ ] TECH-04 192 upgrade effects
+- [ ] TECH-05 costs/times
+- [ ] TECH-06 concurrency
+- [ ] TECH-07 cancellation
+- [ ] TECH-08 reactor loss
+- [ ] TECH-09 hybrid prerequisites
+- [ ] TECH-10 hybrid costs
+- [ ] TECH-11 campaign persistence
+- [ ] TECH-12 skirmish progression
+- [ ] TECH-13 farming limits
+- [ ] TECH-14 rank retention
+- [ ] TECH-15 immediate versus threshold power-up
+
+## P08 — Orders
+- [ ] CMD-01 formations
+- [ ] CMD-02 squads
+- [ ] CMD-03 spacing
+- [ ] CMD-04 group speed
+- [ ] CMD-05 target priority
+- [ ] CMD-06 pursuit
+- [ ] CMD-07 order priority
+- [ ] CMD-08 queues
+- [ ] CMD-09 patrol
+- [ ] CMD-10 guard
+- [ ] CMD-11 follow
+- [ ] CMD-12 retreat
+- [ ] CMD-13 reinforcement
+- [ ] CMD-14 filters
+- [ ] CMD-15 global/local
+- [ ] CMD-16 coordinated abilities
+- [ ] CMD-17 presets
+- [ ] CMD-18 unreachable orders
+
+## P09 — AI
+- [ ] AI-01 economy
+- [ ] AI-02 building
+- [ ] AI-03 production
+- [ ] AI-04 research
+- [ ] AI-05 scouting
+- [ ] AI-06 threats
+- [ ] AI-07 defense
+- [ ] AI-08 offense
+- [ ] AI-09 expansion
+- [ ] AI-10 composition
+- [ ] AI-11 retreat
+- [ ] AI-12 counters
+- [ ] AI-13 personalities
+- [ ] AI-14 difficulty
+- [ ] AI-15 allies
+- [ ] AI-16 neutrals
+- [ ] AI-17 wildlife
+- [ ] AI-18 fog
+- [ ] AI-19 recovery
+- [ ] AI-20 surrender
+
+## P10 — World
+- [ ] WORLD-01 terrain
+- [ ] WORLD-02 traversability
+- [ ] WORLD-03 ground/air/underground navigation
+- [ ] WORLD-04 wall traversal
+- [ ] WORLD-05 water
+- [ ] WORLD-06 destructibles
+- [ ] WORLD-07 doors
+- [ ] WORLD-08 bridges
+- [ ] WORLD-09 hazards
+- [ ] WORLD-10 day/night
+- [ ] WORLD-11 weather
+- [ ] WORLD-12 movement modifiers
+- [ ] WORLD-13 deposits
+- [ ] WORLD-14 tunnels
+- [ ] WORLD-15 permissions
+
+## P11 — Ecology
+- [ ] BIO-01 animal registry
+- [ ] BIO-02 stats
+- [ ] BIO-03 habitats
+- [ ] BIO-04 respawn
+- [ ] BIO-05 host matrix
+- [ ] BIO-06 capture
+- [ ] BIO-07 escape
+- [ ] BIO-08 incubation
+- [ ] BIO-09 sack rates
+- [ ] BIO-10 cocoon vulnerability
+- [ ] BIO-11 host death
+- [ ] BIO-12 nodes
+- [ ] BIO-13 tribes
+- [ ] BIO-14 alien civilizations
+- [ ] BIO-15 agents
+- [ ] BIO-16 allegiance
+- [ ] BIO-17 domestication
+- [ ] BIO-18 rare hosts
+
+## P12 — Territory
+- [ ] TERR-01 boundaries
+- [ ] TERR-02 neutral capture
+- [ ] TERR-03 enemy capture
+- [ ] TERR-04 contest timing
+- [ ] TERR-05 conversion
+- [ ] TERR-06 defense
+- [ ] TERR-07 income
+- [ ] TERR-08 recruitment
+- [ ] TERR-09 abandonment
+- [ ] TERR-10 recapture
+- [ ] TERR-11 infestation
+- [ ] TERR-12 supply/intelligence
+
+## P13 — Campaign
+- [ ] CAMP-01 narrative
+- [ ] CAMP-02 36 objectives
+- [ ] CAMP-03 primary/secondary
+- [ ] CAMP-04 starts
+- [ ] CAMP-05 enemies/triggers
+- [ ] CAMP-06 unlocks
+- [ ] CAMP-07 failure
+- [ ] CAMP-08 checkpoints
+- [ ] CAMP-09 tutorials
+- [ ] CAMP-10 difficulty
+- [ ] CAMP-11 scoring
+- [ ] CAMP-12 challenges
+- [ ] CAMP-13 rewards
+- [ ] CAMP-14 replay
+- [ ] CAMP-15 endings
+- [ ] CAMP-16 army persistence
+
+## P14 — Skirmish
+- [ ] SKIR-01 maps
+- [ ] SKIR-02 slots
+- [ ] SKIR-03 starting tech
+- [ ] SKIR-04 resources
+- [ ] SKIR-05 neutrals
+- [ ] SKIR-06 alliances
+- [ ] SKIR-07 shared vision
+- [ ] SKIR-08 assistance
+- [ ] SKIR-09 team victory
+- [ ] SKIR-10 FFA victory
+- [ ] SKIR-11 alternative victory
+- [ ] SKIR-12 handicap
+- [ ] SKIR-13 time limits
+- [ ] SKIR-14 spectator/AI-only
+- [ ] SKIR-15 presets
+
+## P15 — Recon
+- [ ] INTEL-01 detection
+- [ ] INTEL-02 LOS
+- [ ] INTEL-03 main fog
+- [ ] INTEL-04 sensors
+- [ ] INTEL-05 stealth
+- [ ] INTEL-06 underground
+- [ ] INTEL-07 aerial
+- [ ] INTEL-08 jamming
+- [ ] INTEL-09 last-known
+- [ ] INTEL-10 allied intel
+- [ ] INTEL-11 abilities
+- [ ] INTEL-12 identification
+
+## P16 — Player experience
+- [ ] UX-01 menus
+- [ ] UX-02 new/continue
+- [ ] UX-03 setup
+- [ ] UX-04 pause/settings
+- [ ] UX-05 encyclopedia
+- [ ] UX-06 history
+- [ ] UX-07 army management
+- [ ] UX-08 production/research
+- [ ] UX-09 save slots
+- [ ] UX-10 results
+- [ ] UX-11 achievements
+- [ ] UX-12 accessibility
+- [ ] UX-13 input conflicts
+- [ ] UX-14 help
+- [ ] UX-15 cheats
+
+## P17 — Persistence
+- [ ] SAVE-01 schema
+- [ ] SAVE-02 restrictions
+- [ ] SAVE-03 autosave
+- [ ] SAVE-04 checkpoint restore
+- [ ] SAVE-05 unlocks
+- [ ] SAVE-06 evolution
+- [ ] SAVE-07 research
+- [ ] SAVE-08 custom match
+- [ ] SAVE-09 replay
+- [ ] SAVE-10 profiles
+
+## P18 — Connectivity
+- [ ] NET-01 offline
+- [ ] NET-02 local
+- [ ] NET-03 LAN
+- [ ] NET-04 online
+- [ ] NET-05 authority
+- [ ] NET-06 lobby
+- [ ] NET-07 reconnect
+- [ ] NET-08 AI replacement
+- [ ] NET-09 sync
+- [ ] NET-10 resume
+- [ ] NET-11 competitive rules
+- [ ] NET-12 communication
+
+## P19 — Narrative
+- [ ] LORE-01 Reptilian origin
+- [ ] LORE-02 Veyr objectives
+- [ ] LORE-03 military organization
+- [ ] LORE-04 chronology
+- [ ] LORE-05 conflict
+- [ ] LORE-06 natives
+- [ ] LORE-07 characters
+- [ ] LORE-08 hybrids
+- [ ] LORE-09 geography
+- [ ] LORE-10 endings
+
+## Dependency order
+1. Core match rules, economy, base, production, tech accounting.
+2. Combat, abilities, ecology, territory, world and intelligence.
+3. Orders and AI, then campaign and skirmish.
+4. Player experience, persistence, narrative and connectivity scope (decide offline-first early).
+## Conflicts to resolve
+Historical campaign names/selection aliases vs latest faction identity; Mothership vs Overmind roster accounting; root death vs respawn/succession; manual harvesting vs delegation; reactor level 10 vs four upgrades; 100 unit cap vs eggs/reservations; 120x80 candidate vs full isolated expansion; main-view fog; kill power-up immediate vs rank threshold; conflicting control presets. Preserve owner decisions and mark proposed values. No code, merge or dispatch.
+Total 281 design decision entries across 19 domains; not a completion metric.
