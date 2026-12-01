@@ -24,3 +24,6 @@ Correlates dev combat specification commit 4901212abd27f4001fedb9da8ee699b697b58
 
 ### Content intake ANIM-REF-008
 Generated eight-frame Warrior combat/evolution reference, file a_detailed_storyboard_like_composite_a_futuristic.png, conversation asset file_000000006e30822f806a22fce5b43d78. Sequence ready, windup, contact, defeat, absorption, chitin growth, rank pulse, ready. Rank transformation only on threshold crossing; ordinary kills do not imply instant rank change. Generated animated concept, not runtime rig or clip; binary upload and hash verification pending. RTS reference a_highly_detailed_sci_fi_real_time_strategy_rts.png also generated, binary pending. Written stats prevail over mockup labels.
+
+## ADR-ANIM-009 — Reconnaissance presentation
+Correlates FND-003A dev commit 370683a5dee3d2e52acfd02b7700cb1ebd6f1446. Phantom low-profile sprint, venom strike, adaptive chitin cloak and dash; Phase Lurker phase distortion, neural pulse, quantum cloak; Ninja optical concealment, precision strike and fictional disruption effect. Shared simulation controls detection and damage; cloak must not hide detected targets from authorized sensors, RTS readable status icons and immersive character-centered camera. No real chemical details. Proposed reference and runtime clips pending; no merge.
