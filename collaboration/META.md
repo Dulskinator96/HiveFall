@@ -1,5 +1,5 @@
 # HiveFall | Meta AI collaboration
-Status: HF-RC-001 DESIGN-001 delivered; engineering review pending. 2026-12-01.
+Status: PAUSED_FOR_OWNER_RESUME — earlier HF-RC-002 dispatch is historical; no new assignment active. 2026-12-01.
 Branch: dev. The owner authorizes collaboration, not autonomous publication or credential sharing.
 
 ## Protocol
@@ -106,3 +106,6 @@ Verified live calls: GitHub read/write, Gmail retrieval and existing archived re
 
 ## Owner-directed specialist boundary (2026-12-01)
 GPT owns full game engineering, test, integration, diagnosis and release readiness; owner judges actual play. Meta contributes only bounded tasks where demonstrated design capability helps (original faction infrastructure, visual/geometry and animation specs, independent feasibility critique). Keep IDs, references and current product/animation canon; no regeneration of full game, no unsupported assets or invented measurements. Issue #4 remains historical dispatch pending scope refresh; do not request further broad design until current requirements are pinned. For later review, require machine-readable infrastructure geometry, separate attachments, 5 empty pads with 15-pad clearance, collision/traversal dimensions and dual-camera readability, compare concept sheets without copying assets. GPT independently validates any proposal before integration. Shared game review path: ADR-008; gameplay evidence remains private unless owner chooses to share. Gmail is verified return route; no calendar or autonomous requirement. Meta collaboration should not block unambiguous engineering work explicitly authorized by owner.
+
+## Session closeout — specialist boundary
+WHO: owner approves; GPT leads engineering and testing; Meta optional bounded content specialist. WHAT: future tasks must return actual compatible original asset/rig/material/animation/audio/VFX deliverables or reproducible recipes, not a replacement game or generic concept. WHEN: only after explicit owner resume and a refreshed scoped assignment. WHERE: dev transformer/visual-contracts.json, transformer/manifest.json and feature/animation docs/content-creation/ADR-ANIMATION.md (ADR-ANIM-011), current game closeout in docs/HIVEFALL.md. WHY: preserve approved HiveFall artistic identity and deliver convincing anatomy, realistic wet surfaces and physical motion. HOW: exact references/IDs/provenance, report actual outputs and tests, no unverified claims or unauthorized writes. Issue #4 is historical; do not reactivate without updated scope. No new Meta dispatch at closeout.
