@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "HiveFall",
-  "status": "reference-targets-not-produced",
+  "status": "visual-gate-open-production-assets-not-accepted",
   "authority": {
     "gameplay": "docs/HIVEFALL.md and docs/PRODUCT-OUTLINE.md on dev",
     "presentation": "docs/content-creation/ADR-ANIMATION.md on feature/animation",
@@ -73,9 +73,226 @@
     "owner acceptance"
   ],
   "limitations": [
-    "No production meshes, textures, sound or clips created from these images yet.",
-    "Do not bake a reference screenshot into the playable world.",
-    "Do not publish reference binaries or third-party assets without rights review.",
-    "Exact camera, gameplay labels, roster count and stats are governed by written canon."
-  ]
+    "Recovered five reference originals and verified local hashes; binary import into GitHub remains blocked because connector cannot ingest container file bytes directly.",
+    "The 8-frame GIF is a visual motion reference, not rigged runtime animation.",
+    "No production mesh, texture, sound, rig or clip accepted yet.",
+    "Current preview still uses procedural placeholders; do not market as reference-quality.",
+    "No rights-uncertain third-party asset publication."
+  ],
+  "originals": [
+    {
+      "id": "art.rts.awakening",
+      "name": "Reptilian Hivefall: Awakening RTS Command.png",
+      "sha256": "a0f0b1949838ff51b5162893f781e8e424a4dd5cac3a8951dc770076ee967dad",
+      "bytes": 3142516,
+      "width": 1672,
+      "height": 941,
+      "repoTarget": "docs/concept-art/awakening-rts.png",
+      "state": "original-bytes-recovered-and-hashed; repository-binary-import-pending"
+    },
+    {
+      "id": "art.factions",
+      "name": "HiveFall Faction Design Reference.png",
+      "sha256": "00770ab10b19b1e376f775b6da9fc1cb5200d3e8351781754b35c02791e4a0a0",
+      "bytes": 2762089,
+      "width": 1536,
+      "height": 1024,
+      "repoTarget": "docs/concept-art/faction-reference.png",
+      "state": "original-bytes-recovered-and-hashed; repository-binary-import-pending"
+    },
+    {
+      "id": "art.structures",
+      "name": "HIVEFALL Faction Structures Infographic.png",
+      "sha256": "f21ef89a25c11fb1b5c7e19eb2e4ce5246b3a8971981966794468873c2e4a54e",
+      "bytes": 2457732,
+      "width": 1672,
+      "height": 941,
+      "repoTarget": "docs/concept-art/faction-structures.png",
+      "state": "original-bytes-recovered-and-hashed; repository-binary-import-pending"
+    },
+    {
+      "id": "art.warrior.motion",
+      "name": "Alien Evolution in the Industrial Arena.gif",
+      "sha256": "fda60a6dc437257db6f7dd2738133675d584ab3f5de4a8c7b73ba62e3e23d01a",
+      "bytes": 821584,
+      "width": 434,
+      "height": 437,
+      "frames": 8,
+      "frameDurationMs": 300,
+      "repoTarget": "docs/concept-art/warrior-motion.gif",
+      "state": "original-bytes-recovered-and-hashed; repository-binary-import-pending"
+    },
+    {
+      "id": "art.supremes",
+      "name": "HiveFall: Hybrid Faction Lineup.png",
+      "sha256": "09cd5152557e5444ba1e25ed8d64a17018668c33fd387e8ced6a4122d00cbfcb",
+      "bytes": 2367194,
+      "width": 1672,
+      "height": 941,
+      "repoTarget": "docs/concept-art/hybrid-lineup.png",
+      "state": "original-bytes-recovered-and-hashed; repository-binary-import-pending"
+    }
+  ],
+  "productionQuality": {
+    "principle": "HiveFall is original science fantasy with convincing biological and physical realism. Approved references govern silhouette, material, anatomy, atmosphere and composition; no substitute greybox accepted as production art.",
+    "workflow": [
+      "reference provenance and orthographic anatomical specification",
+      "species-specific sculpt and topology",
+      "UVs and PBR texture baking",
+      "rig, skin weights and locomotion/contact constraints",
+      "semantic animation/audio/VFX binding",
+      "GLB export and engine import",
+      "same-camera rendered comparison",
+      "hardware performance and owner approval"
+    ],
+    "anatomy": [
+      {
+        "id": "reptilian.queen",
+        "requirements": [
+          "distinct reproductive anatomy and crown",
+          "load-bearing limbs and reinforced pelvic/thoracic structures",
+          "egg deployment and transformation articulation"
+        ]
+      },
+      {
+        "id": "reptilian.runner",
+        "requirements": [
+          "agile low-profile anatomy",
+          "species-specific limb proportions and fast gait",
+          "balanced tail and grounded foot contacts"
+        ]
+      },
+      {
+        "id": "reptilian.warrior",
+        "requirements": [
+          "overlapping dark chitin plates, dorsal spines and articulated segmented tail",
+          "joint membranes and underlying musculature",
+          "weight transfer, claws, jaw, breathing, windup/contact/recovery"
+        ]
+      },
+      {
+        "id": "reptilian.ravager",
+        "requirements": [
+          "heavy load-bearing anatomy and mass distribution",
+          "reinforced head, shoulders and limbs",
+          "distinct slow/heavy motion and impact response"
+        ]
+      },
+      {
+        "id": "reptilian.dragon",
+        "requirements": [
+          "hive-family ancestry and plausible wing attachment anatomy",
+          "wing joints and membranes with folded clearance",
+          "grounded and aerial motion; no scaled-up generic warrior"
+        ]
+      },
+      {
+        "id": "reptilian.lifecycle",
+        "requirements": [
+          "egg membrane and organic shell",
+          "arachnid-like hatchling anatomy",
+          "host attachment and incubation",
+          "subterranean cocoon and emergence with persistent node"
+        ]
+      }
+    ],
+    "materials": [
+      "chitin: dielectric specular response, separate plates and flexible membranes, micro-normal and roughness maps",
+      "bioluminescence: restricted veins/organs with controlled bloom and local illumination",
+      "industrial: PBR painted steel, exposed metal, concrete, corrosion and scratches, contact shadowing",
+      "wetness: material-specific absorption, water-film roughness, puddle masks, normal ripples and reflected local lights"
+    ],
+    "weather": {
+      "exposure": "rain only in exposed regions or authored leaks; no uniform indoor rain overlay",
+      "inputs": [
+        "weather intensity",
+        "surface exposure",
+        "water accumulation",
+        "drainage",
+        "wind"
+      ],
+      "outputs": [
+        "world-space rain streaks",
+        "ground/material impact splashes",
+        "puddle ripple normals",
+        "runoff/drips",
+        "surface-specific wetness",
+        "spatial ambience and surface impact audio"
+      ],
+      "gate": "Dry/wet/sheltered comparison from both views; no universal mirror or neon fog."
+    },
+    "firstAssetSet": [
+      "reptilian.warrior",
+      "reptilian.queen",
+      "reptilian.runner",
+      "reptilian.drone",
+      "reptilian.egg",
+      "reptilian.hatchling",
+      "reptilian.cocoon",
+      "reptilian.genetic-reactor",
+      "human.security",
+      "environment.awakening-industrial-kit",
+      "material.wet-industrial"
+    ],
+    "acceptance": {
+      "code": [
+        "real imported skinned mesh and clip playback",
+        "colliders and semantic event consistency",
+        "no duplicate state transitions",
+        "no unrelated gameplay changes"
+      ],
+      "pattern": [
+        "front/side/back silhouette against reference",
+        "anatomy-specific rig and movement",
+        "same-camera wet/dry lighting and material comparison",
+        "legible RTS and close third-person views",
+        "owner reviews actual runtime frames and motion"
+      ],
+      "preservation": [
+        "original reference bytes and hashes retained",
+        "existing approved mechanics and controls retained",
+        "asset IDs and provenance linked",
+        "no silent art downgrade"
+      ],
+      "performance": {
+        "target": "candidate 60fps at 1080p on owner's desktop; measure median/1% low and frame time with actual 100-unit stress and quality tiers",
+        "status": "not measured"
+      },
+      "release": "blocked until actual visual and runtime evidence; placeholder preview not production"
+    },
+    "rendererDecision": "Keep verified browser build for gameplay. Benchmark a small identical art scene in browser renderer versus native candidate using same GLB/PBR assets; no automatic migration. Godot web Compatibility limits advanced rendering; native Forward+ candidate only if measured.",
+    "specialists": [
+      {
+        "role": "wet-surface technical art",
+        "reference": "Sébastien Lagarde, Water drop 3a and 2b",
+        "urls": [
+          "https://seblagarde.wordpress.com/2013/03/19/water-drop-3a-physically-based-wet-surfaces/",
+          "https://seblagarde.wordpress.com/2013/01/03/water-drop-2b-dynamic-rain-and-its-effects/"
+        ]
+      },
+      {
+        "role": "creature animation",
+        "reference": "Amy Drobeck, GDC Animation Bootcamp 2013",
+        "urls": [
+          "https://www.gamedeveloper.com/art/video-breathing-life-into-your-game-s-creatures-through-animation"
+        ]
+      },
+      {
+        "role": "creature production",
+        "reference": "Mimic Creatures, production-ready game creature design",
+        "urls": [
+          "https://www.mimiccreatures.com/blog/creature-design-for-games-production-ready-guide"
+        ]
+      },
+      {
+        "role": "material and rendering implementation",
+        "reference": "Blender Principled BSDF and Godot renderer docs",
+        "urls": [
+          "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
+          "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+          "https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html"
+        ]
+      }
+    ]
+  }
 }
