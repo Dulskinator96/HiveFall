@@ -22,3 +22,7 @@ Run actual editor/PIE checks where available: map opens, collision and movement,
 
 ## Result entry format
 Task / source revision / expected outcome / actual evidence / first-attempt result / defect origin / correction / retest / remaining limits / next action. Keep concise; do not let logging displace development.
+
+
+## SINGULARITY recovery handoffs — 2026-12-10
+User-transferred Meta, Grok and two external research/review responses are inventoried, source-hashed where bytes are available, and reconciled as **unverified engineering proposals** in [HANDOFF-RECOVERY-2026-12-10.md](HANDOFF-RECOVERY-2026-12-10.md). Participant identities for the last two attachments remain provisional; no Claude source was submitted. HiveFall integration objective `SG-HF-UE5-001` remains BLOCKED as last reported by owner; do not substitute installer syntax success for room/UE5 verification. Preserve `dev` as development, `main` as approved release, `feature/animation` as independent animation track, and local dirty Unreal assets. Resume via live read/hash of the exact JS handler source, precondition-gated change, postcondition and idempotency verification; do not reconstruct imagined source or reset to Point A.
