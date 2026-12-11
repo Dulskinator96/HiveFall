@@ -90,3 +90,26 @@ Documentation-only; pause and original canon remain intact. F=(K,R,H,D,S,E), whe
 | Production | reference recovery→Warrior+reactor+wet industrial scene→actual runtime and matched-view comparison→independent CODE/PATTERN/PRESERVATION |
  
 For each requirement r, R_r(S)∈{1,0,?}; failed set contains only established false predicates. Candidate correction maximizes expected owner-aligned gain minus justified cost/uncertainty, subject to authorized feasibility and protected non-regression. Observer attainment O_i=(actual_i-baseline_i)/(ideal_i-baseline_i), using frozen comparable measurements; equal targets use preservation, unknown stays unknown. This projection is not a full executable encoding: read all canonical sources, exact roster, assets and current runtime evidence before reconstruction or acceptance. No fresh build, test or project resume.
+
+## Precision V2 — candidate executable relationships
+All parameters not canonically specified remain unknown. Each row defines state/input, transition, invariant/boundary and oracle; bind exact code and units before execution. Documentation only, no resume.
+| Domain | State and transformation | Protected boundary and verification |
+|---|---|---|
+| Direct control | u=(signed W/S,signed D/A); v=s u/max(1,‖u‖); p'=p+v dt before collision | yaw-independent; zero input zero velocity target; compare headings and collision |
+| RTS camera | pan=s Rz(yaw)u_screen dt; independent stored pose | screen-aligned at every orbit; test cardinal and intermediate angles |
+| Ownership | eligible={u:alive(u)∧owner(u)=player}; selection=eligible∩pointer region | enemy never grants orders; test hostile, dead, empty and hold selection |
+| Population | N_f'=N_f+spawn−death; spawn only if resulting N_f≤100 | actual units, not UI count; test cap and concurrent spawn |
+| Construction | pads=(5,8,12,15) by canonical expansion; build requires eligible empty pad and resources | root separate; no negative resources or double occupancy |
+| Lifecycle | finite state machine of canonical Queen→egg→hatchling→host→incubation→exit→burrow→cocoon→emergence; sack≤30 eggs | legal transitions only; royal egg succession; timing/cost unknown unless sourced |
+| Progression | faction×mission index, 3×12; supreme unlock at 12, four archetypes per faction | canonical roster; no premature unlock |
+| Combat | HP'=max(0,HP−D(attacker,target,state)); D unresolved until canon bound | simulation owns damage/reward, event idempotence; no invented armor formula |
+| Fog | visible(x)=actual eligible unit sensing x; explored'=explored∪visible | camera alone cannot reveal objective; test hostile indicator gating |
+| Geometry/rig | p_world=M p_local; skin p'=Σ w_j M_j p, Σw_j=1 | distinct anatomy, valid weights and contact; compare original silhouettes and motion |
+| Projection | q=PVMp; divide by q_w when valid; matched camera | reference landmarks in pixels, clipping and composition; no proxy acceptance |
+| Light/material | L_o=L_e+∫f_r L_i max(0,n·ω)dω; declared color/exposure | chitin, membranes, wet steel and concrete; matched linear-light render plus owner verdict |
+| Rain | m'=m+dt(inflow−outflow), bounded nonnegative; exposed or authored leak only | dry sheltered regions, drainage and correlated impact events |
+| Audio/VFX | shared event ID/time/location; y_c=Σ h_ci*x_i for stationary paths | spatial response and event timing; presentation cannot cause damage |
+| Networking | authoritative ordered state transitions; duplicate event IDs idempotent | future scope; test convergence under loss/latency when implemented |
+| Performance | frame time=1000/fps ms; candidate 60fps implies 16.67ms average at 1080p | actual 100-unit stress, report distribution and memory; candidate not approved threshold |
+| Transformer | dependency graph entity/event→assets→build; affected closure only | source/output hashes and actual imported/runtime artifacts; no generated-spec proxy |
+Subjective setup: owner evaluates matched views and actual play on anatomy, composition, material realism, motion, sound, atmosphere, UI and intended experience. Record each as accepted/rejected/unknown with rationale, reference and revision; never average away rejection or substitute pixel error. Freeze reference and objective metrics before trial. CODE, PATTERN, PRESERVATION separate; OBE attainment=(actual−baseline)/(ideal−baseline) only for comparable numerical metrics. Unknown references or implementation remain unknown. Prior canon and pause unchanged.
