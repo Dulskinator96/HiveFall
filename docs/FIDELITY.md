@@ -68,3 +68,25 @@ Read latest refs and inspect exact changes before consequential actions; these a
 
 ## 2026-12-03 — Owner-authorized alternative: Unreal AI workflow and phone-first tower defense exploration
 Owner requests the AI-assisted Unreal method be logged as an alternative, and wants a playable mobile game to explore. Reference: Unreal Sensei candidate tutorial https://www.youtube.com/watch?v=R_HFCPd5eAw (chapter outline: MCP 06:07, C++ 21:17, properties 44:11, Blueprints 1:01:08, artwork 1:19:11, game logic 1:38:18, level design 2:03:21, UI 2:09:49). Exact video identity and full transcript remain unconfirmed. Official experimental editor tooling: https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor . Evaluate installed compatible UE version, authorized local tools, actual editor edits/rendered output and cost before any migration; never expose an unauthenticated editor endpoint. Phone is the portable play/creative direction surface; desktop is richer production. Separate tower-defense play experiment may explore levels, enemies, defensive placement, upgrades, progression and fun through a lightweight touch-first browser prototype. These exploratory mechanics do NOT replace or revise HiveFall's original RTS/third-person factions, campaigns, controls, visual fidelity or pause on full production. No migration, native iOS build, engine installation or paid dependency authorized or demonstrated. Public-safe summary only; no private handoff content, credentials, personal details or proprietary assets transferred.
+
+
+## 2026-12-11 — Mathematical fidelity projection v1
+Documentation-only; pause and original canon remain intact. F=(K,R,H,D,S,E), where K=sections 1–3, R=relationships below, H=protected requirements in sections 1–3 and 5, D=production dependencies in section 5, S=dated evidence in section 4 and subsequent checkpoints, E=section 6 and reference register. Pre-projection blob 43d83f70dcf1dba63d4b7173723427ccf6d77f7b. No private continuity material imported.
+
+| Relationship | Mathematical binding / acceptance |
+|---|---|
+| Factions | F={Reptilian Hives,Veyr,Armed Forces}; distinct production, root authority, audiovisual identity |
+| Campaign | 3×12=36 planned missions; five initial playable selections per faction; actual unit count per faction ≤100 |
+| Progression | conventional through level 8; level 12 unlocks four supreme archetypes per faction; canonical roster controls |
+| Construction | initial empty pads=5, expansion sequence 5→8→12→15; HQ/root separate |
+| Lifecycle | Queen→egg→hatchling→host attachment→incubation→exit→burrow→cocoon→emergence; persistent node/webbing; sack capacity ≤30 eggs; royal egg required for Queen |
+| Simulation | RTS and direct modes read/write one authoritative state; possession requires owned living unit, subject to explicit egg lifecycle control |
+| Camera | direct velocity=s·worldInput, independent of camera yaw; RTS pan=s·Rz(yaw)·screenInput; independent poses |
+| Selection | eligible={living owned units within selection rule}; hostile selection cannot grant order authority |
+| Fog/objectives | reveal requires actual unit entering zone, not camera; visibility gates hostile indicators |
+| Art | source region→anatomy/geometry→rig/material→motion→matched camera render→perceptual acceptance |
+| Weather | exposed world-space surfaces or authored leaks→wetness/accumulation/drainage→ripples/splashes/runoff and spatial sound |
+| Transformer | entity/event ID→geometry/rig/material/animation/audio/VFX/collision/gameplay/build; simulation owns damage and rewards |
+| Production | reference recovery→Warrior+reactor+wet industrial scene→actual runtime and matched-view comparison→independent CODE/PATTERN/PRESERVATION |
+ 
+For each requirement r, R_r(S)∈{1,0,?}; failed set contains only established false predicates. Candidate correction maximizes expected owner-aligned gain minus justified cost/uncertainty, subject to authorized feasibility and protected non-regression. Observer attainment O_i=(actual_i-baseline_i)/(ideal_i-baseline_i), using frozen comparable measurements; equal targets use preservation, unknown stays unknown. This projection is not a full executable encoding: read all canonical sources, exact roster, assets and current runtime evidence before reconstruction or acceptance. No fresh build, test or project resume.
