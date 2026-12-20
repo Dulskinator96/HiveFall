@@ -1,0 +1,28 @@
+name: Annex remote checks
+on:
+  push:
+    branches: [dev]
+    paths:
+      - '.github/workflows/annex.yml'
+      - 'codex-hive/relay/*.py'
+permissions:
+  contents: read
+concurrency:
+  group: annex-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [camera, controls, examiner]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check reference behavior and emit receipt
+        working-directory: codex-hive/relay
+        run: python3 -B remote_check.py ${{ matrix.suite }}
