@@ -6,6 +6,9 @@ import time
 import unittest
 
 SUITES = {
+    "graphics": ("test_graphics", "GraphicsTests", ("visible", "occluded", "depth")),
+    "effects": ("test_effects", "EffectsTests", ("stereo", "envelope", "distance")),
+    "replay": ("test_replay", "ReplayTests", ("rates", "handoff", "resize")),
     "camera": ("test_annex_camera", "CameraTests", ("frustum", "groups", "bad_inputs")),
     "controls": ("test_tactical_view", "RoutingTests", ("directions", "reversible", "conflicting_inputs")),
     "examiner": ("test_remote_check", "GateTests", ("missing", "skip", "failure", "success")),
