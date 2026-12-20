@@ -72,7 +72,10 @@ def main():
     require(compiler, 'compiler missing: use an x64 developer shell on Windows')
     version = subprocess.run([compiler]+([] if win else ['--version']), capture_output=True,
                              timeout=10)
-    banner = (version.stdout+version.stderr).decode(errors='replace').strip().splitlines()[0]
+    lines = (version.stderr + b'\n' + version.stdout).decode(errors='replace').splitlines()
+    banner = next((line.strip() for line in lines if re.search(r'\d+\.\d+\.\d+', line)), '')
+    require(banner, 'cannot identify compiler version')
+    compiler_digest = sha(Path(compiler).read_bytes())
     flags = (['/nologo','/std:c++20','/W4','/WX','/permissive-','/O2','/MT','/EHsc',
               '/Brepro',*spec['sources'],'/Fe:'+name,'/link','/INCREMENTAL:NO','/Brepro']
              if win else ['-std=c++20','-O2','-Wall','-Wextra','-Wconversion','-Wshadow',
@@ -131,7 +134,7 @@ def main():
         for app in builds:
             same(binary,app.read_bytes())
         receipt = dict(app=name,revision=os.getenv('GITHUB_SHA','workspace'),
-                       machine=platform.machine(),os=platform.system(),compiler=banner,flags=flags,
+                       machine=platform.machine(),os=platform.system(),compiler=banner,compiler_sha256=compiler_digest,flags=flags,
                        driver_sha256=sha(Path(__file__).read_bytes()),python=platform.python_version(),
                        inputs={p:sha(v) for p,v in files.items()},sha256=sha(binary),
                        builds_matched=2,verification=results[0],profile_input_sha256=sha(workload),
