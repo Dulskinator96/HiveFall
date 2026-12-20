@@ -1,0 +1,32 @@
+name: Native route verification
+on:
+  push:
+    branches: [dev]
+    paths: ['codex-hive/native/**', '.github/workflows/native.yml']
+permissions:
+  contents: read
+concurrency:
+  group: native-route-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  route:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, compiler: gcc, options: '-DCMAKE_CXX_COMPILER=g++' }
+          - { os: ubuntu-24.04, compiler: clang, options: '-DCMAKE_CXX_COMPILER=clang++' }
+          - { os: windows-2022, compiler: msvc, options: '-A x64' }
+    name: route / ${{ matrix.compiler }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: cmake -S codex-hive/native -B build ${{ matrix.options }}
+      - run: cmake --build build --config Release --parallel 2
+      - run: ctest --test-dir build -C Release --no-tests=error --verbose
+        env:
+          ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
