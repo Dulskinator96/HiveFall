@@ -1,0 +1,59 @@
+name: Native production
+on:
+  push:
+    branches: [dev]
+    paths: ['codex-hive/production/**', '.github/workflows/production.yml']
+permissions:
+  contents: read
+concurrency:
+  group: production-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  sanitize:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check locked inputs and run Clang memory and undefined behavior checks
+        working-directory: codex-hive/production/framecheck
+        env:
+          ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+        run: |
+          sha256sum --strict --check SHA256SUMS
+          clang++ -std=c++20 -O1 -g -Wall -Wextra -Werror -Wconversion -Wshadow -pedantic-errors -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all main.cpp -o instrumented
+          python3 -I verify.py ./instrumented
+  build:
+    needs: sanitize
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Build twice, check, inject faults and measure (Linux)
+        if: runner.os == 'Linux'
+        working-directory: codex-hive/production
+        run: python3 -I build.py framecheck verified
+      - name: Build twice, check, inject faults and measure (Windows)
+        if: runner.os == 'Windows'
+        working-directory: codex-hive/production
+        shell: cmd
+        run: |
+          for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set "VSROOT=%%i"
+          if not defined VSROOT exit /b 1
+          call "%VSROOT%\VC\Auxiliary\Build\vcvars64.bat" || exit /b 1
+          python -I build.py framecheck verified
+      - name: Store only checked files
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: FrameCheck-${{ runner.os }}-x64
+          path: codex-hive/production/verified/
+          if-no-files-found: error
+          retention-days: 14

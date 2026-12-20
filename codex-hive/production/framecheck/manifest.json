@@ -1,0 +1,10 @@
+{
+  "name": "framecheck",
+  "sources": ["main.cpp"],
+  "verifier": "verify.py",
+  "profile_args": [],
+  "profile_rows": 100000,
+  "repetitions": 9,
+  "max_median_ms": 1000,
+  "timeout_seconds": 10
+}
