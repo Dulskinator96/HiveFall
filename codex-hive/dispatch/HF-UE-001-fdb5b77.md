@@ -1,0 +1,7 @@
+# HF-UE-001 — reference qualification handoff
+
+Source: fdb5b77ef765bce7ad29790cb52d2a5480039485; examined 2026-12-20. Supplement, do not replace HF-UE-001-63ba531.md.
+
+[Hosted run 50587736328](https://github.com/Dulskinator96/HiveFall/actions/runs/50587736328): six completed successful jobs; all six JSON log receipts match source SHA, 19 tests, zero failures/errors/skips/missing/expected failures. Graphics: 16 synthetic frames, minimum 16 landmark pixels; effects: 8000 stereo frames, center peak 15941; replay: 1200 cm diagonal pan over one second at six update rates. CODE: pass for hosted reference scope only. PATTERN: partial; native engine, physical input, production audio and visual acceptance remain unverified. PRESERVATION: pass for examined changes since prior dispatch; no gameplay asset modifications.
+
+Next: retain six suites as regression baseline; do not rerun unchanged reference work merely to claim progress. Designated editor writer first confirms authorized host, authentication, quota and worktree; follow existing cold-reload recovery and physical-input dispatch. After recovery compare actual Annex occlusion and unscaled frames against reference, verify native timing and held-input transitions; audio remains diagnostic only until approved creative progression. Record actual native receipts and independent examination before owner visual approval. No new infrastructure or simultaneous editor writers. No native execution or available credits established; no new quota timestamp found in examined records. No completion claim.
